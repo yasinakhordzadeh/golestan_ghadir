@@ -1,6 +1,8 @@
 import 'dart:convert';
+import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import '../models/app_models.dart';
+import '../theme/app_theme.dart';
 
 /// سرویس دریافت محتوای آنلاین و بررسی نسخه جدید از مخزن گیت‌هاب
 class RemoteContentService {
@@ -58,7 +60,7 @@ class RemoteContentPayload {
   final String updateNotes;
   final List<NotificationItem> notifications;
   final List<NewsItem> news;
-  final List<ProgramSchedule> programs;
+  final List<ProgramEvent> programs;
 
   bool get hasNewVersion => latestBuild > RemoteContentService.currentBuild;
 
@@ -88,11 +90,13 @@ class RemoteContentPayload {
           date: (item['date'] ?? '').toString(),
           tag: (item['tag'] ?? 'اطلاعیه').toString(),
           summary: (item['summary'] ?? '').toString(),
-          content: (item['content'] ?? '').toString(),
+          body: (item['body'] ?? item['content'] ?? '').toString(),
+          icon: Icons.campaign_rounded,
+          accentColor: GolestanColors.primaryGreen,
         );
       }).toList(),
       programs: rawPrograms.whereType<Map<String, dynamic>>().map((p) {
-        return ProgramSchedule(
+        return ProgramEvent(
           id: (p['id'] ?? '').toString(),
           title: (p['title'] ?? '').toString(),
           dayAndTime: (p['dayAndTime'] ?? '').toString(),

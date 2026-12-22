@@ -37,7 +37,7 @@ class AppState extends ChangeNotifier {
   final List<String> _registeredWorkshops = [];
   final List<ContactMessage> _sentMessages = [];
   List<NewsItem> _remoteNews = [];
-  List<ProgramSchedule> _remotePrograms = [];
+  List<ProgramEvent> _remotePrograms = [];
   RemoteContentPayload? latestRemotePayload;
   bool isSyncingRemote = false;
 
@@ -66,7 +66,7 @@ class AppState extends ChangeNotifier {
   List<DonationRecord> get donations => List.unmodifiable(_donations);
   List<NotificationItem> get notifications => List.unmodifiable(_notifications);
   List<NewsItem> get allNews => [..._remoteNews, ...MockData.news];
-  List<ProgramSchedule> get allPrograms =>
+  List<ProgramEvent> get allPrograms =>
       [..._remotePrograms, ...MockData.programs];
   List<String> get registeredWorkshops =>
       List.unmodifiable(_registeredWorkshops);
