@@ -13,7 +13,7 @@ class RemoteContentService {
 
   /// پس از ساخت مخزن گیت‌هاب، نام کاربری خود را جایگزین YOUR_USERNAME کنید
   static const String githubOwner = 'yasinakhordzadeh';
-  static const String githubRepo = 'golestan_ghadir';
+  static const String githubRepo = 'golestan_ghadir_app';
   static const String branch = 'main';
 
   static String get remoteJsonUrl =>
