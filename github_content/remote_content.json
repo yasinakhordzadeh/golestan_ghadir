@@ -1,0 +1,17 @@
+{
+  "latestVersion": "1.0.0",
+  "latestBuild": 1,
+  "forceUpdate": false,
+  "apkDownloadUrl": "https://github.com/YOUR_USERNAME/golestan_ghadir/releases/latest/download/app-release.apk",
+  "updateNotes": "نسخه اولیه اپلیکیشن گلستان غدیر (غدیریون) با تایپوگرافی فارسی و سیستم ثبت‌نام.",
+  "notifications": [
+    {
+      "id": "remote_n1",
+      "title": "خوش‌آمدگویی از سرور گیت‌هاب",
+      "body": "پویش‌های جدید و اطلاعیه‌های فوری مجموعه به‌صورت آنلاین در این بخش منتشر می‌شوند.",
+      "timeLabel": "آنلاین"
+    }
+  ],
+  "news": [],
+  "programs": []
+}
